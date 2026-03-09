@@ -1,0 +1,118 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+  background:#f5f5f5;
+}
+
+.container{
+  width:600px;
+  margin:60px auto;
+  background:white;
+  padding:30px;
+  border-radius:10px;
+  border:1px solid #ddd;
+}
+
+h2{
+  text-align:center;
+  margin-bottom:20px;
+}
+
+
+.inputRow{
+  display:flex;
+  gap:10px;
+  margin-bottom:20px;
+}
+
+.inputRow input{
+  flex:1;
+  padding:10px;
+  border-radius:6px;
+  border:1px solid #4da3ff;
+  outline:none;
+}
+
+.saveBtn{
+  background:#4da3ff;
+  border:none;
+  padding:10px 18px;
+  border-radius:6px;
+  color:white;
+  cursor:pointer;
+}
+
+.tableBox{
+  border:1px solid #ccc;
+  border-radius:6px;
+  overflow:hidden;
+}
+
+.tableHeader{
+  display:flex;
+  justify-content:space-between;
+  padding:10px;
+  background:#e5ecf7;
+  font-weight:bold;
+}
+
+.tableRow{
+  display:flex;
+  justify-content:space-between;
+  padding:10px;
+  border-top:1px solid #eee;
+}
+
+.name{
+  flex:1;
+}
+
+.actions{
+  display:flex;
+  gap:10px;
+}
+
+.editBtn{
+  background:#6ee7b7;
+  border:none;
+  padding:5px 12px;
+  border-radius:5px;
+  cursor:pointer;
+}
+
+.deleteBtn{
+  background:#ff6b6b;
+  border:none;
+  padding:5px 12px;
+  border-radius:5px;
+  color:white;
+  cursor:pointer;
+}
+
+
+.editSection{
+  display:flex;
+  gap:10px;
+  margin-top:20px;
+}
+
+.editSection input{
+  flex:1;
+  padding:10px;
+  border:2px solid orange;
+  border-radius:6px;
+}
+
+.updateBtn{
+  background:#7c3aed;
+  color:white;
+  border:none;
+  padding:10px 18px;
+  border-radius:6px;
+  cursor:pointer;
+}
